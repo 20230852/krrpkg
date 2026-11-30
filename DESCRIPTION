@@ -1,0 +1,18 @@
+Package: krrpkg
+Type: Package
+Title: Kernel Ridge Regression with a Gaussian Kernel
+Version: 0.1.0
+Authors@R: c(
+    person("예림", "나",
+      email = "20230852@sungshin.ac.kr",
+      role = c("aut", "cre")
+    )
+  )
+Description: Fits kernel ridge regression (KRR) with the Gaussian kernel
+    and predicts at new data through an S3 predict() method. Written for
+    Advanced Statistical Analysis, Assignment 2.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
