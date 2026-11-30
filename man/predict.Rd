@@ -19,5 +19,6 @@ A numeric vector of length m with the predicted values.
 }
 \description{
 S3 method for predict() on "krr_fit" objects. For new data
-x_* it computes f_hat(x_\emph{) = sum_i alpha_i * exp(-rho * ||x_} - x_i||^2).
+it returns the KRR prediction: the kernel matrix between the new data
+and the training data, multiplied by the estimated coefficient vector alpha_hat.
 }
